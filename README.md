@@ -1,16 +1,84 @@
-# React + Vite
+ StyleMatch AI 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+StyleMatch AI is a luxury beauty salon marketplace designed for Hyderabad that helps users discover premium salons, receive AI-powered recommendations, explore salon services, and book appointments seamlessly.
 
-Currently, two official plugins are available:
+ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+ Modern Landing Page
+- Luxury black & gold UI
+- Premium salon marketplace branding
+- Responsive design
 
-## React Compiler
+ Salon Marketplace
+- Browse premium salons
+- Search salons by name
+- View ratings, specialties, and pricing
+- Luxury salon cards with images
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+ AI Beauty Advisor
+- Personalized salon recommendations
+- Recommendations based on:
+  - Occasion
+  - Budget
+  - Service Type
+- AI Match Score system
 
-## Expanding the ESLint configuration
+ Salon Details Page
+- Detailed salon information
+- Dynamic service menus
+- Pricing information
+- Direct booking access
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ Appointment Booking
+- Full name input
+- Mobile number input
+- Salon selection
+- Service selection
+- Date selection
+- Booking confirmation screen
+
+ Customer Reviews
+- Customer testimonials
+- Feedback submission form
+- Premium review section
+
+
+
+ Tech Stack
+
+- React.js
+- React Router DOM
+- Vite
+- JavaScript
+- CSS-in-JS Styling
+
+
+
+ Problem Statement
+
+Finding trustworthy beauty salons can be difficult due to scattered information, lack of personalization, and poor booking experiences.
+
+StyleMatch AI solves this by combining salon discovery, AI-powered recommendations, reviews, and appointment booking into one seamless platform.
+
+
+
+ AI Usage
+
+AI is used to:
+- Analyze user preferences
+- Recommend suitable salons
+- Match services based on occasion and budget
+- Improve decision-making through personalized suggestions
+
+
+
+ Target City
+
+Hyderabad, India
+
+
+ Developed By
+
+Adapa Vyshnavi
+
+AI Startup Buildathon 2026 – Beauty Salon Marketplace Challenge
